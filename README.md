@@ -38,4 +38,3 @@ Medallion Architecture — Bronze, Silver and Gold layers.
 
 ## Project Status
 
-Under development.
